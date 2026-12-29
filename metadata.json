@@ -1,0 +1,6 @@
+{
+  "name": "The Thirty Twoth Dental Studio",
+  "description": "Warm, welcoming multi-page website for The Thirty Twoth Dental Studio in Mandi House near Bengali Market, New Delhi, featuring services, WhatsApp appointment booking, and directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
